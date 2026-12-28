@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use Grade Nudge, please cite it and the published paper."
+title: "Grade Nudge"
+type: software
+authors:
+  - family-names: "Smith"
+    given-names: "Ben O."
+    orcid: "https://orcid.org/0000-0003-1286-0852"
+repository-code: "https://github.com/tazzben/GradeNudge"
+url: "https://bensresearch.com/nudge/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Improved grade outcomes with an e-mailed \"grade nudge\""
+  authors:
+    - family-names: "Smith"
+      given-names: "Ben O."
+      orcid: "https://orcid.org/0000-0003-1286-0852"
+    - family-names: "White"
+      given-names: "Dustin R."
+    - family-names: "Kuzyk"
+      given-names: "Patricia C."
+    - family-names: "Tierney"
+      given-names: "James E."
+  doi: "10.1080/00220485.2017.1397570"
+  url: "https://doi.org/10.1080/00220485.2017.1397570"
+  journal: "The Journal of Economic Education"
+  volume: "49"
+  issue: "1"
+  start: "1"
+  end: "7"
+  year: 2018
+  month: 1
